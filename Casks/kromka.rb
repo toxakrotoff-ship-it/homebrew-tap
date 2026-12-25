@@ -1,6 +1,6 @@
 cask "kromka" do
-  version "2.0.3"
-  sha256 "2be14a6c24deca3854a41c53d6d66016d004ce518f4e96966906150a215d13dc"
+  version "2.1.0"
+  sha256 "6cf952094970cda51f28452a3bcbe5bfdc2681ad41bd4f84ed7ccaa4342f68e4"
 
   url "https://github.com/toxakrotoff-ship-it/Kromka/releases/download/v#{version}/Kromka-macOS-universal.zip"
   name "Кромка"
@@ -8,7 +8,8 @@ cask "kromka" do
   desc "Menu bar sidebar with shortcuts, reminders and developer tools"
   homepage "https://github.com/toxakrotoff-ship-it/Kromka"
 
-  depends_on macos: ">= :sonoma"
+  auto_updates true
+  depends_on macos: :sonoma
 
   app "Кромка.app"
 end

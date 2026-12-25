@@ -8,11 +8,13 @@ brew install --cask toxakrotoff-ship-it/tap/kromka
 
 Если в «Программах» уже есть Кромка, выйди из неё и перенеси старую копию в резервную папку перед установкой. Первый запуск и разрешения описаны в [руководстве по установке](https://github.com/toxakrotoff-ship-it/Kromka#установка).
 
-## Обновление через Homebrew
+## Обновления
+
+С версии 2.1.0 Кромка сама проверяет релизы GitHub и устанавливает подписанные обновления при выходе. Если предпочитаешь обновляться через Homebrew, отключи фоновую проверку в меню приложения и закрой Кромку перед обновлением.
 
 ```sh
 brew update
-brew upgrade --cask toxakrotoff-ship-it/tap/kromka
+brew upgrade --cask --greedy toxakrotoff-ship-it/tap/kromka
 ```
 
 ## Удаление
