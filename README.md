@@ -2,9 +2,9 @@
 
 **English** · [Русский](README.ru.md)
 
-[Kromka](https://github.com/toxakrotoff-ship-it/Kromka) is a native macOS sidebar for shortcuts, tasks, calendar events and developer tools. It supports English and Russian and runs on **macOS 14 Sonoma or later**, on both Apple Silicon and Intel.
+[Kromka](https://toxakrotoff-ship-it.github.io/Kromka/?lang=en) is a native macOS sidebar for shortcuts, tasks, calendar events and developer tools. It supports English and Russian and runs on **macOS 14 Sonoma or later**, on both Apple Silicon and Intel.
 
-[User guide](https://github.com/toxakrotoff-ship-it/Kromka/blob/main/docs/guide.en.md) · [Installation options](https://github.com/toxakrotoff-ship-it/Kromka#installation) · [Data and permissions](https://github.com/toxakrotoff-ship-it/Kromka#data-and-permissions)
+[User guide](https://toxakrotoff-ship-it.github.io/Kromka/guide/en/) · [Installation options](https://toxakrotoff-ship-it.github.io/Kromka/guide/en/#installation) · [Data and permissions](https://toxakrotoff-ship-it.github.io/Kromka/guide/en/#permissions)
 
 ## Install
 
@@ -14,7 +14,7 @@ If you already installed Kromka from a ZIP, quit it and move the old copy out of
 brew install --cask toxakrotoff-ship-it/tap/kromka
 ```
 
-Homebrew downloads the universal ZIP from GitHub Releases and checks its SHA-256 against the [cask](Casks/kromka.rb). The app uses an ad hoc signature and has no Apple notarization. See the [first-launch instructions](https://github.com/toxakrotoff-ship-it/Kromka#first-launch) if macOS cannot verify the developer.
+Homebrew downloads the universal ZIP from GitHub Releases and checks its SHA-256 against the [cask](Casks/kromka.rb). The app uses an ad hoc signature and has no Apple notarization. See the [first-launch instructions](https://toxakrotoff-ship-it.github.io/Kromka/guide/en/#first-launch) if macOS cannot verify the developer.
 
 Open Kromka from Applications, then hover halfway down the left edge of the screen. To switch languages, choose **Language** from Kromka’s menu bar icon.
 
@@ -37,4 +37,4 @@ brew uninstall --cask kromka
 
 ## Maintainers
 
-See [Publishing a Kromka release](https://github.com/toxakrotoff-ship-it/Kromka/blob/main/docs/releases.en.md#homebrew) for the cask update procedure.
+See [Publishing a Kromka release](https://toxakrotoff-ship-it.github.io/Kromka/guide/en/releases.html#homebrew) for the cask update procedure.
