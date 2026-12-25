@@ -1,28 +1,40 @@
-# Homebrew tap · Кромка
+# Kromka for Homebrew
 
-[Кромка](https://github.com/toxakrotoff-ship-it/Kromka) — боковая панель для macOS 14 и новее. Интерфейс на русском и английском. Один пакет для Apple Silicon и Intel.
+**English** · [Русский](README.ru.md)
+
+[Kromka](https://github.com/toxakrotoff-ship-it/Kromka) is a native macOS sidebar for shortcuts, tasks, calendar events and developer tools. It supports English and Russian and runs on **macOS 14 Sonoma or later**, on both Apple Silicon and Intel.
+
+[User guide](https://github.com/toxakrotoff-ship-it/Kromka/blob/main/docs/guide.en.md) · [Installation options](https://github.com/toxakrotoff-ship-it/Kromka#installation) · [Data and permissions](https://github.com/toxakrotoff-ship-it/Kromka#data-and-permissions)
+
+## Install
+
+If you already installed Kromka from a ZIP, quit it and move the old copy out of Applications for safekeeping before switching to Homebrew.
 
 ```sh
 brew install --cask toxakrotoff-ship-it/tap/kromka
 ```
 
-Если в «Программах» уже есть Кромка, выйди из неё и перенеси старую копию в резервную папку перед установкой. Первый запуск и разрешения описаны в [руководстве по установке](https://github.com/toxakrotoff-ship-it/Kromka#установка).
+Homebrew downloads the universal ZIP from GitHub Releases and checks its SHA-256 against the [cask](Casks/kromka.rb). The app uses an ad hoc signature and has no Apple notarization. See the [first-launch instructions](https://github.com/toxakrotoff-ship-it/Kromka#first-launch) if macOS cannot verify the developer.
 
-## Обновления
+Open Kromka from Applications, then hover halfway down the left edge of the screen. To switch languages, choose **Language** from Kromka’s menu bar icon.
 
-С версии 2.1.0 Кромка сама проверяет релизы GitHub и устанавливает подписанные обновления при выходе. Если предпочитаешь обновляться через Homebrew, отключи фоновую проверку в меню приложения и закрой Кромку перед обновлением.
+## Update
+
+Starting with 2.1.0, Kromka checks for signed updates and installs them when you quit. To manage updates through Homebrew only, turn off **Check Automatically** in Kromka’s menu and quit the app before running these commands.
 
 ```sh
 brew update
 brew upgrade --cask --greedy toxakrotoff-ship-it/tap/kromka
 ```
 
-## Удаление
+The cask declares `auto_updates true`. The `--greedy` flag includes it in the upgrade. After a built-in update, check the running version in Kromka’s menu.
+
+## Uninstall
 
 ```sh
 brew uninstall --cask kromka
 ```
 
-## English
+## Maintainers
 
-Use the install command above to get Kromka, a sidebar for macOS 14+ available in English and Russian. This third-party tap installs the universal ZIP from the project's GitHub Releases and checks its SHA-256. The app has an ad hoc signature and no Apple notarization. See the [first-launch guide](https://github.com/toxakrotoff-ship-it/Kromka#english).
+See [Publishing a Kromka release](https://github.com/toxakrotoff-ship-it/Kromka/blob/main/docs/releases.en.md#homebrew) for the cask update procedure.
