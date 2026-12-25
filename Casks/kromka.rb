@@ -1,6 +1,6 @@
 cask "kromka" do
-  version "2.1.0"
-  sha256 "6cf952094970cda51f28452a3bcbe5bfdc2681ad41bd4f84ed7ccaa4342f68e4"
+  version "2.2.0"
+  sha256 "e6a9b8f675b290f2cf0db434da57ea16a1beb3eed00c18d039b18f217979b13c"
 
   url "https://github.com/toxakrotoff-ship-it/Kromka/releases/download/v#{version}/Kromka-macOS-universal.zip"
   name "Кромка"

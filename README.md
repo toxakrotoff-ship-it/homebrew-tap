@@ -1,6 +1,6 @@
 # Homebrew tap · Кромка
 
-[Кромка](https://github.com/toxakrotoff-ship-it/Kromka) — боковая панель для macOS 14 и новее. Один пакет для Apple Silicon и Intel.
+[Кромка](https://github.com/toxakrotoff-ship-it/Kromka) — боковая панель для macOS 14 и новее. Интерфейс на русском и английском. Один пакет для Apple Silicon и Intel.
 
 ```sh
 brew install --cask toxakrotoff-ship-it/tap/kromka
@@ -25,4 +25,4 @@ brew uninstall --cask kromka
 
 ## English
 
-Use the install command above to get Kromka, a Russian-language sidebar for macOS 14+. This third-party tap installs the universal ZIP from the project's GitHub Releases and checks its SHA-256. The app has an ad hoc signature and no Apple notarization. See the [first-launch guide](https://github.com/toxakrotoff-ship-it/Kromka#english).
+Use the install command above to get Kromka, a sidebar for macOS 14+ available in English and Russian. This third-party tap installs the universal ZIP from the project's GitHub Releases and checks its SHA-256. The app has an ad hoc signature and no Apple notarization. See the [first-launch guide](https://github.com/toxakrotoff-ship-it/Kromka#english).
